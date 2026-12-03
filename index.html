@@ -3,7 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shakl</title>
+<title>Shakl — Fitness &amp; Gym Trainer for iPhone</title>
+<link rel="canonical" href="https://shakl.app/">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shakl">
+<meta property="og:url" content="https://shakl.app/">
+<meta property="og:title" content="Shakl — your personal trainer on iPhone">
+<meta property="og:description" content="A gym plan built around you, three daily rings from Apple Health, and sleep and recovery coaching.">
+<meta property="og:image" content="https://shakl.app/icon.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Shakl","operatingSystem":"iOS","applicationCategory":"HealthApplication","url":"https://shakl.app/","description":"Personal gym trainer for iPhone with Apple Health rings, sleep and recovery coaching."}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Shakl is your personal trainer on your phone: a workout plan built around you, three daily rings from Apple Health, sleep and stress coaching, and advice that follows your results.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -475,7 +486,7 @@ details p{color:var(--muted);padding-bottom:18px}
     document.querySelectorAll('.nav nav a,.doc .tabs a').forEach(function(a){
       if(a.getAttribute('href')==='#'+key) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     });
-    var titles={home:'Shakl',privacy:'Privacy Policy · Shakl',terms:'Terms of Use · Shakl',health:'Health & Safety · Shakl',subscription:'Subscription Terms · Shakl',support:'Support · Shakl'};
+    var titles={home:'Shakl — Fitness & Gym Trainer for iPhone',privacy:'Privacy Policy · Shakl',terms:'Terms of Use · Shakl',health:'Health & Safety · Shakl',subscription:'Subscription Terms · Shakl',support:'Support · Shakl'};
     document.title=titles[key];
     if(key==='home'&&homeAnchors[h]){var el=document.getElementById(h);if(el)el.scrollIntoView();}
     else window.scrollTo(0,0);
