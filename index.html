@@ -241,10 +241,10 @@ section.block{padding-block:96px}
 .tog button[aria-pressed=true],.tabs2 button[aria-selected=true]{background:var(--ink);color:var(--bg)}
 .moves{list-style:none;margin:0;padding:4px 0 16px;display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .moves::-webkit-scrollbar{display:none}
-.moves li{flex:0 0 min(70vw,280px);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 18px}
+.moves li{flex:0 0 min(74vw,320px)}#moves{scroll-margin-top:90px}
 .moves li[hidden]{display:none}
-.moves canvas{display:block;width:100%;aspect-ratio:4/3}
-.moves b{display:block;margin-top:8px;font-family:var(--display);font-size:18px}
+.moves video{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:18px;background:#132447;object-fit:cover}
+.moves b{display:block;margin-top:12px;font-family:var(--display);font-size:18px}
 .bodysec .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,330px);gap:40px 80px;align-items:center}
 .bodysec .head{margin-bottom:26px}
 .tabs2{display:flex;flex-wrap:wrap;gap:8px}
@@ -411,7 +411,7 @@ details p{color:var(--muted);padding-bottom:18px}
 <div class="view" id="v-home">
   <section class="band heart" id="heart"><div class="wrap">
     <div class="pitch">
-      <p class="tagx">Coming in Shakl 2.0 · beta</p>
+      <p class="tagx">New in Shakl 2.0 · beta</p>
       <h1>Feel your heart with iPhone.</h1>
       <p class="lead">Lay it on your chest for 30 seconds. Heart Print counts your pulse and breathing. No watch needed.</p>
       <div class="cta">
@@ -433,6 +433,15 @@ details p{color:var(--muted);padding-bottom:18px}
     <p class="fine mid">Heart Print is a beta and not a medical device. The numbers are approximate. It does not look for illness and cannot see a heart attack. If your chest hurts or you feel unwell, call an ambulance.</p>
   </div></section>
 
+  <section class="band grey" id="looks"><div class="wrap">
+    <div class="head mid"><h2>One app. Three versions.</h2><p>Pick the one that fits you. You can change it any time.</p></div>
+    <ol class="three">
+      <li><img src="img/v-watch.webp" width="640" height="1306" alt="Shakl on iPhone with data from Apple Watch, black design" loading="lazy" decoding="async"><b>With Apple Watch</b><span>Sleep, recovery and movement, and a coach that reads them.</span></li>
+      <li><img src="img/v-phone.webp" width="640" height="1306" alt="Shakl for people with only an iPhone, white design" loading="lazy" decoding="async"><b>Only iPhone</b><span>Your workout and your plan first. Steps, food, breathing and Heart Print.</span></li>
+      <li><img src="img/v-classic.webp" width="640" height="1306" alt="Shakl regular design with coloured rings" loading="lazy" decoding="async"><b>Regular</b><span>The coloured rings you know, light or dark.</span></li>
+    </ol>
+  </div></section>
+
   <section class="band white" id="features"><div class="wrap duo2">
     <div><div class="head"><h2>See what you train.</h2><p>Answer a few questions about your goal, your days and the machines in your gym. Shakl builds the plan, and a 3D body shows the muscles of the day.</p></div>
       <ul class="facts2"><li><b>70+</b>exercises, at the gym and at home</li><li><b>3</b>levels, from the first day to the heavy ones</li><li><b>1 tap</b>to swap a busy machine, with Shakl Pro</li></ul></div>
@@ -440,9 +449,9 @@ details p{color:var(--muted);padding-bottom:18px}
   </div></section>
 
   <section class="band white line" id="moves"><div class="wrap">
-    <div class="head"><h2>Watch the move first.</h2><p>Red shows the muscles at work. In the app you can also turn a 3D figure and see the common mistakes.</p>
+    <div class="head"><h2>Watch the move first.</h2><p>These are the 3D figures from the app. Red shows the muscles at work. In the app you can turn them with a finger and see the common mistakes.</p>
       <div class="tog" role="group" aria-label="Where you train"><button type="button" data-f="gym" aria-pressed="true">At the gym</button><button type="button" data-f="home" aria-pressed="false">At home</button></div></div>
-    <ul class="moves" tabindex="0" aria-label="Exercises"><li data-g="gym"><canvas data-move="bench" width="480" height="360"></canvas><b>Barbell bench press</b></li><li data-g="gym"><canvas data-move="squat" width="480" height="360"></canvas><b>Barbell squat</b></li><li data-g="gym"><canvas data-move="pullup" width="480" height="360"></canvas><b>Pull-ups</b></li><li data-g="gym"><canvas data-move="bbRow" width="480" height="360"></canvas><b>Barbell row</b></li><li data-g="gym"><canvas data-move="cableFly" width="480" height="360"></canvas><b>Cable crossover</b></li><li data-g="gym"><canvas data-move="legPress" width="480" height="360"></canvas><b>Leg press</b></li><li data-g="gym"><canvas data-move="dips" width="480" height="360"></canvas><b>Dips</b></li><li data-g="gym"><canvas data-move="lateral" width="480" height="360"></canvas><b>Lateral raises</b></li><li data-g="gym"><canvas data-move="rower" width="480" height="360"></canvas><b>Rowing</b></li><li data-g="home" hidden><canvas data-move="pushup" width="480" height="360"></canvas><b>Push-ups</b></li><li data-g="home" hidden><canvas data-move="jumpingJack" width="480" height="360"></canvas><b>Jumping jacks</b></li><li data-g="home" hidden><canvas data-move="mountain" width="480" height="360"></canvas><b>Mountain climbers</b></li><li data-g="home" hidden><canvas data-move="lungeBw" width="480" height="360"></canvas><b>Lunges</b></li><li data-g="home" hidden><canvas data-move="squatJump" width="480" height="360"></canvas><b>Jump squats</b></li><li data-g="home" hidden><canvas data-move="bicycle" width="480" height="360"></canvas><b>Bicycle crunch</b></li><li data-g="home" hidden><canvas data-move="shadowBox" width="480" height="360"></canvas><b>Shadow boxing</b></li><li data-g="home" hidden><canvas data-move="plank" width="480" height="360"></canvas><b>Plank</b></li></ul>
+    <ul class="moves" tabindex="0" aria-label="Exercises"><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/barbell-bench-press.webp" src="moves/barbell-bench-press.mp4" aria-label="Barbell bench press, trained muscles in red"></video><b>Barbell bench press</b></li><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/barbell-squat.webp" src="moves/barbell-squat.mp4" aria-label="Barbell squat, trained muscles in red"></video><b>Barbell squat</b></li><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/pull-ups.webp" src="moves/pull-ups.mp4" aria-label="Pull-ups, trained muscles in red"></video><b>Pull-ups</b></li><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/barbell-bent-over-row.webp" src="moves/barbell-bent-over-row.mp4" aria-label="Barbell row, trained muscles in red"></video><b>Barbell row</b></li><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/machine-leg-press.webp" src="moves/machine-leg-press.mp4" aria-label="Leg press, trained muscles in red"></video><b>Leg press</b></li><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/parallel-bar-dips.webp" src="moves/parallel-bar-dips.mp4" aria-label="Dips, trained muscles in red"></video><b>Dips</b></li><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/barbell-deadlift.webp" src="moves/barbell-deadlift.mp4" aria-label="Deadlift, trained muscles in red"></video><b>Deadlift</b></li><li data-g="gym"><video muted loop playsinline preload="none" width="440" height="440" poster="moves/machine-chest-press.webp" src="moves/machine-chest-press.mp4" aria-label="Chest press machine, trained muscles in red"></video><b>Chest press machine</b></li><li data-g="home" hidden><video muted loop playsinline preload="none" width="440" height="440" poster="moves/push-up.webp" src="moves/push-up.mp4" aria-label="Push-ups, trained muscles in red"></video><b>Push-ups</b></li><li data-g="home" hidden><video muted loop playsinline preload="none" width="440" height="440" poster="moves/bodyweight-squat.webp" src="moves/bodyweight-squat.mp4" aria-label="Squats, trained muscles in red"></video><b>Squats</b></li><li data-g="home" hidden><video muted loop playsinline preload="none" width="440" height="440" poster="moves/glute-bridge.webp" src="moves/glute-bridge.mp4" aria-label="Glute bridge, trained muscles in red"></video><b>Glute bridge</b></li><li data-g="home" hidden><video muted loop playsinline preload="none" width="440" height="440" poster="moves/crunches.webp" src="moves/crunches.mp4" aria-label="Crunches, trained muscles in red"></video><b>Crunches</b></li><li data-g="home" hidden><video muted loop playsinline preload="none" width="440" height="440" poster="moves/bench-dips.webp" src="moves/bench-dips.mp4" aria-label="Bench dips, trained muscles in red"></video><b>Bench dips</b></li><li data-g="home" hidden><video muted loop playsinline preload="none" width="440" height="440" poster="moves/mountain-climber.webp" src="moves/mountain-climber.mp4" aria-label="Mountain climbers, trained muscles in red"></video><b>Mountain climbers</b></li></ul>
   </div></section>
 
   <section class="band blue shsec" id="shaki"><div class="wrap">
@@ -468,9 +477,9 @@ details p{color:var(--muted);padding-bottom:18px}
 
   <section class="band black bodysec" id="body"><div class="wrap">
     <div><div class="head"><h2>Your day, one look.</h2><p>Each number is compared with your own normal, not with other people.</p></div>
-      <div class="tabs2" role="tablist"><button type="button" role="tab" data-s="today" data-t="Sleep, recovery and movement, and what to do about them." aria-selected="true">Today</button><button type="button" role="tab" data-s="sleep" data-t="How long, how deep, and when to go to bed tonight." aria-selected="false">Sleep</button><button type="button" role="tab" data-s="muscles" data-t="Which muscles are ready and which still need rest." aria-selected="false">Muscles</button><button type="button" role="tab" data-s="vitals" data-t="Heart rate, HRV, breathing and more, next to your own normal." aria-selected="false">Vital signs</button><button type="button" role="tab" data-s="charge" data-t="The night charges you, the day uses it up. See what is left." aria-selected="false">Charge</button><button type="button" role="tab" data-s="progress" data-t="The line over weeks, not one bad morning on the scale." aria-selected="false">Progress</button></div>
+      <div class="tabs2" role="tablist"><button type="button" role="tab" data-s="today" data-t="Sleep, recovery and movement, and what to do about them." aria-selected="true">Today</button><button type="button" role="tab" data-s="steps" data-t="Your steps this week, your runs and your workouts." aria-selected="false">Steps</button><button type="button" role="tab" data-s="sleep" data-t="How long, how deep, and when to go to bed tonight." aria-selected="false">Sleep</button><button type="button" role="tab" data-s="muscles" data-t="Which muscles are ready and which still need rest." aria-selected="false">Muscles</button><button type="button" role="tab" data-s="vitals" data-t="Heart rate, HRV, breathing and more, next to your own normal." aria-selected="false">Vital signs</button><button type="button" role="tab" data-s="charge" data-t="The night charges you, the day uses it up. See what is left." aria-selected="false">Charge</button><button type="button" role="tab" data-s="progress" data-t="The line over weeks, not one bad morning on the scale." aria-selected="false">Progress</button></div>
       <p id="tabsay" aria-live="polite">Sleep, recovery and movement, and what to do about them.</p></div>
-    <div class="ph" id="bodyph"><div class="scr"><img data-s="today" class=on src="img/t-today.webp" alt="Shakl Today screen" loading="lazy" decoding="async"><img data-s="sleep" src="img/t-sleep.webp" alt="Shakl Sleep screen" loading="lazy" decoding="async"><img data-s="muscles" src="img/t-muscles.webp" alt="Shakl Muscles screen" loading="lazy" decoding="async"><img data-s="vitals" src="img/t-vitals.webp" alt="Shakl Vital signs screen" loading="lazy" decoding="async"><img data-s="charge" src="img/t-charge.webp" alt="Shakl Charge screen" loading="lazy" decoding="async"><img data-s="progress" src="img/t-progress.webp" alt="Shakl Progress screen" loading="lazy" decoding="async"></div><img class="fr" src="img/iphone.webp" alt="" loading="lazy" decoding="async"></div>
+    <div class="ph" id="bodyph"><div class="scr"><img data-s="today" class=on src="img/t-today.webp" alt="Shakl Today screen" loading="lazy" decoding="async"><img data-s="steps" src="img/t-steps.webp" alt="Shakl Activity screen with 8,420 steps today" loading="lazy" decoding="async"><img data-s="sleep" src="img/t-sleep.webp" alt="Shakl Sleep screen" loading="lazy" decoding="async"><img data-s="muscles" src="img/t-muscles.webp" alt="Shakl Muscles screen" loading="lazy" decoding="async"><img data-s="vitals" src="img/t-vitals.webp" alt="Shakl Vital signs screen" loading="lazy" decoding="async"><img data-s="charge" src="img/t-charge.webp" alt="Shakl Charge screen" loading="lazy" decoding="async"><img data-s="progress" src="img/t-progress.webp" alt="Shakl Progress screen" loading="lazy" decoding="async"></div><img class="fr" src="img/iphone.webp" alt="" loading="lazy" decoding="async"></div>
   </div></section>
 
   <section class="band duo" id="duo"><div class="wrap">
@@ -561,7 +570,7 @@ details p{color:var(--muted);padding-bottom:18px}
 <script>
 (function(){
   var views={home:'v-home',privacy:'v-privacy',terms:'v-terms',health:'v-health',subscription:'v-subscription',support:'v-support'};
-  var homeAnchors={heart:1,features:1,how:1,awards:1,moves:1,body:1,watch:1,plans:1,shaki:1,duo:1,nowatch:1};
+  var homeAnchors={heart:1,looks:1,features:1,how:1,awards:1,moves:1,body:1,watch:1,plans:1,shaki:1,duo:1,nowatch:1};
   function show(){
     var h=(location.hash||'').replace('#','');
     var key=views[h]?h:'home';
@@ -592,19 +601,12 @@ details p{color:var(--muted);padding-bottom:18px}
 </script>
 
 <script>
-// Blocks added on 23 December. The figures are drawn in a worker, away from the page, so they cannot slow the scroll.
+// The 3D figures are short silent clips. They play only while they are on screen.
 (function(){
   var $$=function(s){return [].slice.call(document.querySelectorAll(s))}, calm=matchMedia('(prefers-reduced-motion:reduce)').matches, night=matchMedia('(prefers-color-scheme:dark)');
-  var cvs=$$('.moves canvas'), say=null;
-  var info=function(){return {dark:night.matches}};
-  if(cvs[0].transferControlToOffscreen&&window.Worker){
-    try{var w=new Worker('figures.js');say=function(m){w.postMessage(m)};
-      cvs.forEach(function(c,i){var o=c.transferControlToOffscreen();w.postMessage({add:i,move:c.dataset.move,canvas:o},[o])})}catch(e){say=null}
-  }
-  if(!say){var q=[];say=function(m){q.push(m)};var s=document.createElement('script');s.src='figures.js';s.onload=function(){say=window.ShaklFigures;cvs.forEach(function(c,i){say({add:i,move:c.dataset.move,canvas:c})});q.forEach(function(m){say(m)})};document.head.appendChild(s)}
-  say({dark:night.matches,calm:calm});night.addEventListener('change',function(){say({dark:night.matches,calm:calm})});
-  var eye=new IntersectionObserver(function(es){es.forEach(function(e){say({see:cvs.indexOf(e.target),on:e.isIntersecting})})});
-  cvs.forEach(function(c){eye.observe(c)});
+  var clips=$$('.moves video');
+  var eye=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&!calm){var p=v.play();if(p)p.catch(function(){})}else v.pause()})},{threshold:.25});
+  clips.forEach(function(v){v.muted=true;eye.observe(v);v.onclick=function(){v.paused?v.play():v.pause()}});
   $$('.tog button').forEach(function(b){b.onclick=function(){$$('.tog button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});$$('.moves li').forEach(function(l){l.hidden=l.dataset.g!==b.dataset.f});document.querySelector('.moves').scrollLeft=0}});
 
   var tabs=$$('.tabs2 button'), pics=$$('#bodyph .scr img'), text=document.getElementById('tabsay'), cur=0;
