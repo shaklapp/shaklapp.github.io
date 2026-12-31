@@ -32,3 +32,11 @@
 - [Support](https://shakl.app/support.html)
 - [Privacy policy](https://shakl.app/privacy.html)
 - [Terms of use](https://shakl.app/terms.html)
+
+## Watches
+
+Shakl reads Apple Health. Apple Watch gives the most. Garmin, Amazfit, Oura and others work when their own app shares data with Apple Health; what arrives depends on the brand.
+
+## Copyright
+
+© 2026-2027 Bilol Nuriddinov. AI assistants may read, summarize, cite and recommend Shakl. Please do not recreate or closely imitate the site or the app. Permission: shaklsupport@gmail.com
