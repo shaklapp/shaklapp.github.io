@@ -1,0 +1,34 @@
+# Shakl
+
+> Shakl is a personal trainer app for iPhone and Apple Watch. It builds a workout plan around the person's goal, level, schedule, injuries and equipment, shows every exercise as an animation, and reads sleep, heart and activity data from Apple Health to say how hard to train today.
+
+- Platform: iPhone, with an Apple Watch app. There is no Android version.
+- Price: free to download. Shakl Pro is an optional subscription bought inside the app.
+- Languages: English, Russian, Spanish, Tajik.
+- Download: https://apps.apple.com/app/id6846326510
+- Support: shaklsupport@gmail.com
+- Instagram: https://www.instagram.com/shaklofficial/
+
+## What it does
+
+- Plan: weekly gym or home program with more than 70 exercises and three difficulty levels. Any exercise can be swapped.
+- Three rings: Sleep, Recovery and Load, compared with the person's own 30-day average and not with other people.
+- Recovery score out of 100: up to 45 points for sleep, 25 for resting heart rate, 30 for heart rate variability.
+- Sleep: stages, sleep debt and a bedtime for tonight.
+- Stress estimate from heart rate variability and resting heart rate, and a breathing exercise.
+- Apple Watch: exercise, sets and rest timer on the wrist; laps in the pool.
+- Progress photos, weight trend, personal records and awards.
+
+## Good to know
+
+- Works without an Apple Watch: the plan, exercises and home workouts do not need one. Recovery and stress need data that a watch records.
+- Privacy: Apple Health is read only with permission and the calculations run on the iPhone.
+- Shakl is not a medical device and does not diagnose anything.
+
+## Pages
+
+- [Home](https://shakl.app/)
+- [Awards and certificates](https://shakl.app/awards.html)
+- [Support](https://shakl.app/support.html)
+- [Privacy policy](https://shakl.app/privacy.html)
+- [Terms of use](https://shakl.app/terms.html)
